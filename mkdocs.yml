@@ -1,0 +1,6 @@
+site_name: TENON Smart Lock & Mortise Engineering Reference
+site_description: Open hardware pre-survey documentation for commercial hotel levers, narrow-stile IP66 aluminum locks, and automatic push-pull biometric smart locks from Guangdong AP Tenon Sci. & Tech. Co., Ltd.
+nav:
+  - Overview: index.md
+  - Mortise & Door Matrix: mortise-matrix.md
+  - Field Commissioning SOP: commissioning-sop.md
